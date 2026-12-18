@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung – Fisch TV Remote</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<p><a href="./">← Fisch TV Remote</a></p>
+<h1>Datenschutzerklärung</h1>
+<p>Stand: 18. Dezember 2026</p>
+
+<p>Fisch TV Remote ist eine private Android-App zur Fernsteuerung eines Android-TV-Fernsehers. Die App hat keinen
+eigenen Server. Es werden keine Daten an den Entwickler oder an Dritte übermittelt, es gibt keine Werbung, keine
+Analyse- und keine Tracking-Dienste.</p>
+
+<h2>Fernseher im Heimnetz</h2>
+<p>Die App verbindet sich direkt mit dem Fernseher im eigenen Netzwerk. Für die Kopplung erzeugt sie ein Zertifikat,
+das nur auf dem Handy gespeichert wird. Adresse und Name des Fernsehers bleiben ebenfalls auf dem Handy.</p>
+
+<h2>YouTube und Google-Konto</h2>
+<p>Die Anmeldung mit einem Google-Konto ist freiwillig. Die App nutzt die YouTube API Services und fordert nur die
+Berechtigung <code>https://www.googleapis.com/auth/youtube.readonly</code> an. Damit liest sie:</p>
+<ul>
+  <li>den Namen des YouTube-Kanals des Kontos, um „Verbunden als …“ anzuzeigen,</li>
+  <li>die Liste der abonnierten Kanäle und deren neueste Videos,</li>
+  <li>Suchergebnisse und die YouTube-Trends.</li>
+</ul>
+<p>Die App ändert nichts am Konto: Sie abonniert nichts, bewertet nichts und schreibt keine Kommentare.</p>
+<p>Zugriffs- und Aktualisierungstoken sowie der Kanalname werden nur lokal auf dem Handy gespeichert, in den privaten
+App-Daten. Die Anfragen gehen direkt vom Handy an die Server von Google; die Daten werden nur angezeigt und nicht
+weitergegeben, nicht ausgewertet und nicht dauerhaft gespeichert. Tippt man auf ein Video, schickt die App dessen
+Link an den eigenen Fernseher.</p>
+<p>Die Verbindung lässt sich jederzeit trennen: in der App unter Einstellungen → YouTube → „Trennen“ (das löscht die
+Token auf dem Handy und widerruft sie bei Google) oder in den Google-Kontoeinstellungen unter
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Beim Deinstallieren der App
+werden alle lokal gespeicherten Daten gelöscht.</p>
+<p>Es gelten außerdem die <a href="https://www.youtube.com/t/terms">Nutzungsbedingungen von YouTube</a> und die
+<a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>.</p>
+
+<h2>Twitch</h2>
+<p>Die Anmeldung bei Twitch ist ebenfalls freiwillig und nutzt nur die Berechtigung <code>user:read:follows</code>,
+um die Live-Kanäle anzuzeigen, denen das Konto folgt. Auch diese Token bleiben nur auf dem Handy und lassen sich in der
+App trennen. Es gilt die <a href="https://www.twitch.tv/p/legal/privacy-notice/">Datenschutzerklärung von
+Twitch</a>.</p>
+
+<h2>App-Symbole</h2>
+<p>Namen und Symbole der Apps lädt die App aus einem eigenen App-Store im Heimnetz oder aus dem Google Play Store. Dabei
+wird nur der Paketname der App abgefragt.</p>
+
+<h2>Kontakt</h2>
+<p>Fragen zur App und zum Datenschutz bitte über die
+<a href="https://github.com/Fischjoghurt/tvremote/issues">Issues dieses Projekts auf GitHub</a>.</p>
+</main>
+</body>
+</html>

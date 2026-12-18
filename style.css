@@ -1,0 +1,11 @@
+body { font-family: system-ui, sans-serif; line-height: 1.55; margin: 0; color: #1b1c1e; background: #f6f7f9; }
+main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+h1 { font-size: 1.8rem; margin-bottom: .5rem; }
+h2 { font-size: 1.2rem; margin-top: 2rem; }
+a { color: #1f6aa5; }
+code { background: #e6e9ee; padding: 0 .25em; border-radius: 4px; font-size: .9em; }
+@media (prefers-color-scheme: dark) {
+  body { color: #e3e4e6; background: #16181b; }
+  a { color: #8cc4f2; }
+  code { background: #2a2e33; }
+}
